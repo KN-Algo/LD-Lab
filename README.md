@@ -112,7 +112,7 @@ Projekt realizowany przez członków **KN Algo** przy Politechnice Wrocławskiej
   * **[Bartłomiej Kuk](https://github.com/PEXEL2002)** - Team Leader, Pomysłodawca projektu
   * **[Adrian Goral](https://github.com/xEdziu)** - Integracja frontendu z backendem, tester i wsparcie programistów
   * **[Wiktor Jankowski-Ostrowski](https://github.com/WiktorPWR)** - Wsparcie merytoryczne, autor dokumentacji wymagań
-
+  * **[Franciszek Pora](https://github.com/francesspot)** - Backend, wsparcie mentalne i motywacyjne
 -----
 
 <div align="center">
